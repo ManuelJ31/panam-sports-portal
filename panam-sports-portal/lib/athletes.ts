@@ -235,9 +235,10 @@ function buildSeries(results: ResultRow[]): SeriesRow[] {
       return { key, label: last.category ?? "General", team: last.team, points, change };
     })
     .sort(
+      // Individual series first (they are the athlete's own results), then the longest, then the latest.
       (x, y) =>
-        y.points.length - x.points.length ||
         Number(x.team) - Number(y.team) ||
+        y.points.length - x.points.length ||
         y.points[y.points.length - 1].date.localeCompare(x.points[x.points.length - 1].date)
     );
 }
@@ -254,7 +255,8 @@ export function getNocAthleteView(nocCode: string) {
         .sort((x, y) => x.eventDate.localeCompare(y.eventDate) || x.id.localeCompare(y.id))
         .map(toResultRow);
       const series = buildSeries(results);
-      const main = series[0];
+      // Headline change: the first series with at least two results (individual ones come first).
+      const main = series.find((s) => s.points.length >= 2) ?? series[0];
       const row: AthleteRow = {
         id: a.id,
         label: athleteLabel(a),
