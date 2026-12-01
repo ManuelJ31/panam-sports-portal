@@ -4,6 +4,8 @@
 //   npm run users                                  create anything missing, rewrite the outputs
 //   npm run users -- --add-admin <username> "<Label>" [--owner]
 //   npm run users -- --reset <username>            give that user a new password
+//   npm run users -- --reset-committees            new easy-to-remember passwords for every committee
+//   npm run users -- --set <username> "<password>" choose a password yourself (min. 8 characters)
 //   npm run users -- --remove <username>
 //
 // Everything lives in .secrets/ (ignored by git):
@@ -12,7 +14,10 @@
 //   auth.env         AUTH_SECRET and AUTH_USERS (hashes only) to paste into Vercel;
 //                    copy it to .env.local to try the login locally
 //
-// Existing passwords never change unless you --reset them.
+// Existing passwords never change unless you --reset or --set them.
+// Committee passwords are three words and a number ("river-coral-tiger-47"):
+// easy to remember and to read out (about 29 bits). Admin/owner passwords stay
+// fully random, because they open every committee.
 
 import { randomBytes, randomInt, scryptSync } from "node:crypto";
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
@@ -36,6 +41,25 @@ function newPassword() {
   return `${group()}-${group()}-${group()}`;
 }
 
+const WORDS = [...new Set(`acorn amber anchor apple arrow aspen autumn badge bamboo beach berry birch bison
+blossom breeze bridge brook cabin cactus camel candle canoe canyon carbon cedar cherry cliff cloud clover
+cobalt comet coral cotton crane creek crystal daisy dawn delta desert dolphin dragon dune eagle ember falcon
+feather fern field flame forest fox garden ginger glacier gold granite grove harbor hawk hazel heron hill
+honey island ivory jaguar jasmine jungle kayak kite lagoon lake lantern laurel lemon lilac lily lotus maple
+marble meadow mango mirror moon moss mountain nectar north oasis ocean olive orange orchid otter palm panda
+pearl pebble pepper pine planet plum pond poppy prairie quartz rabbit rain raven reef ribbon river robin
+rocket rose sage sailor sand shadow shell silver sky sparrow spring star stone storm summer sunset swan tango
+thunder tiger timber topaz tulip tundra turtle valley velvet violet walnut wave willow winter wolf zebra
+apricot basil beacon blaze boulder bronze canal castle cheetah cinnamon citrus copper cypress dahlia ebony
+fjord galaxy garnet harvest iris jade juniper koala lava lynx magnet nutmeg opal peach pilot quill radar
+saffron`.split(/\s+/))];
+
+function memorablePassword() {
+  const word = () => WORDS[randomInt(WORDS.length)];
+  return `${word()}-${word()}-${word()}-${randomInt(10, 100)}`;
+}
+const passwordFor = (user) => (user.role === "noc" ? memorablePassword() : newPassword());
+
 function hashPassword(password) {
   const salt = randomBytes(16);
   return `${salt.toString("hex")}:${scryptSync(password, salt, 32).toString("hex")}`;
@@ -54,7 +78,7 @@ const changes = [];
 
 function ensure(user) {
   if (store.users.some((u) => u.username === user.username)) return;
-  store.users.push({ ...user, password: newPassword() });
+  store.users.push({ ...user, password: passwordFor(user) });
   changes.push(`created ${user.username}`);
 }
 
@@ -78,8 +102,22 @@ for (let i = 0; i < args.length; i++) {
   } else if (flag === "--reset") {
     const user = store.users.find((u) => u.username === (args[++i] ?? "").toLowerCase());
     if (!user) throw new Error("Unknown username for --reset");
-    user.password = newPassword();
+    user.password = passwordFor(user);
     changes.push(`new password for ${user.username}`);
+  } else if (flag === "--reset-committees") {
+    for (const user of store.users.filter((u) => u.role === "noc")) {
+      user.password = passwordFor(user);
+    }
+    changes.push("new passwords for every committee");
+  } else if (flag === "--set") {
+    const user = store.users.find((u) => u.username === (args[++i] ?? "").toLowerCase());
+    const password = args[++i] ?? "";
+    if (!user) throw new Error("Unknown username for --set");
+    if (password.length < 8 || password !== password.trim()) {
+      throw new Error("The password needs at least 8 characters and no spaces at the ends");
+    }
+    user.password = password;
+    changes.push(`password set for ${user.username}`);
   } else if (flag === "--remove") {
     const username = (args[++i] ?? "").toLowerCase();
     const before = store.users.length;

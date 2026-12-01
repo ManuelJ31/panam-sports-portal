@@ -16,7 +16,7 @@ export async function POST(req: NextRequest) {
     password?: unknown;
   } | null;
   const username = String(body?.username ?? "").trim().toLowerCase();
-  const password = String(body?.password ?? "");
+  const password = String(body?.password ?? "").trim();
 
   const user = loadUsers().find((u) => u.username === username);
   const valid = verifyPassword(password, user?.hash);
