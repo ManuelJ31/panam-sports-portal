@@ -3,6 +3,7 @@ import { Montserrat } from "next/font/google";
 import "flag-icons/css/flag-icons.min.css";
 import "./globals.css";
 import Footer from "@/components/Footer";
+import SessionBar from "@/components/SessionBar";
 
 const montserrat = Montserrat({
   subsets: ["latin"],
@@ -25,6 +26,7 @@ export default function RootLayout({
       <body
         className={`${montserrat.variable} flex min-h-screen flex-col bg-paper-off font-sans text-navy antialiased`}
       >
+        <SessionBar />
         {children}
         <Footer />
       </body>

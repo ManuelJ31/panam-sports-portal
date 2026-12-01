@@ -8,7 +8,8 @@
     "build": "next build",
     "start": "next start",
     "lint": "next lint",
-    "generate:pdfs": "next build && node scripts/generate-pdfs.mjs"
+    "generate:pdfs": "next build && node scripts/generate-pdfs.mjs",
+    "users": "node scripts/manage-users.mjs"
   },
   "dependencies": {
     "flag-icons": "^7.5.0",

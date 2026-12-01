@@ -51,6 +51,8 @@ async function main() {
     cwd: rootDir,
     stdio: "ignore",
     shell: true,
+    // The headless browser has no login: this local-only server skips it.
+    env: { ...process.env, AUTH_DISABLED: "1" },
   });
 
   const stopServer = () => {

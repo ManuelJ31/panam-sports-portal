@@ -176,9 +176,43 @@ python scripts/methodologist_workbooks.py   # one Excel per methodologist
   (home card and `/athletes` pages do not exist).
 - Names are shown by default. Build with `ATHLETE_NAMES=hidden` to show athlete
   IDs instead of names everywhere.
-- The portal has no authentication of its own: access to the deployed site is what
-  protects the athlete data (names and ages of athletes, some of them minors).
-  Confirm the deployment's access protection before loading real data.
+- Each committee's athlete section is reached from a card on that committee's
+  report page (`/athletes/<NOC>`). `/athletes` (all committees) is for admins.
+- Access is protected by the portal's own login, see "Logins and access" below.
+
+## Logins and access
+
+Every page and every dashboard PDF is behind a login (`middleware.ts`). There is
+one fixed username and password per committee, which only shows that committee's
+weekly reports, PDFs and athlete section, plus administrator accounts that see
+all committees:
+
+| Role | Who | Sees |
+| --- | --- | --- |
+| `noc` | one per committee (`grn`, `ant`, ...) | only its own committee |
+| `admin` | Panam Sports (`panamsports`), Olympic Solidarity (`solidaridad`) | everything, read-only |
+| `owner` | program owner (`owner`) | everything; the only one who manages credentials |
+
+```bash
+npm run users                                   # creates missing users, rewrites the outputs
+npm run users -- --add-admin ioc "IOC"          # extra administrator (add --owner for owner role)
+npm run users -- --reset grn                    # new password for one user
+npm run users -- --remove ioc
+```
+
+Everything is written to `.secrets/` (ignored by git, never commit it):
+`credentials.csv` (usernames and passwords to hand out), `store.json` (source of
+truth) and `auth.env`. Passwords are stored only as scrypt hashes in the
+deployment. To publish or change logins:
+
+1. Run `npm run users`.
+2. In Vercel (Settings, Environment Variables, Production) set `AUTH_SECRET` and
+   `AUTH_USERS` from `.secrets/auth.env`, then redeploy. **Set them before the
+   first deploy with login: without `AUTH_SECRET` the site answers 503.**
+3. For a local run, copy `.secrets/auth.env` to `.env.local`.
+
+Sessions last 12 hours. `AUTH_DISABLED=1` turns the login off for a local server
+only (used by `generate:pdfs`); it is ignored on Vercel.
 
 ## Extending further
 

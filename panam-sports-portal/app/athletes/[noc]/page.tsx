@@ -47,10 +47,10 @@ export default async function NocAthletesPage({
   return (
     <main className="mx-auto w-full max-w-canvas flex-1 px-6 pb-24 pt-10 sm:px-10 sm:pt-14">
       <Link
-        href="/athletes"
+        href={latestReport ? `/report/${latestReport.id}` : "/"}
         className="eyebrow inline-flex items-center gap-1.5 text-navy-faint transition-colors hover:text-blue-dim"
       >
-        <span aria-hidden>&larr;</span> Athlete Tracking
+        <span aria-hidden>&larr;</span> {noc.name} weekly report
       </Link>
 
       <header className="mb-10 mt-8 animate-fadeUp">
@@ -73,14 +73,6 @@ export default async function NocAthletesPage({
         </div>
         <p className="mt-4 text-sm text-navy-soft">
           {view.asOf ? `Ages as of ${formatDate(view.asOf)}. ` : ""}
-          {latestReport && (
-            <Link
-              href={`/report/${latestReport.id}`}
-              className="font-medium text-blue transition-colors hover:text-blue-dim"
-            >
-              Latest weekly report <span aria-hidden>&rarr;</span>
-            </Link>
-          )}
         </p>
       </header>
 

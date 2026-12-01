@@ -10,8 +10,10 @@ import {
   getProgramGroup,
   getReport,
 } from "@/lib/reports";
-import { countAthletesForNoc } from "@/lib/athletes";
+import { getNocAthleteView, hasAthleteData } from "@/lib/athletes";
 import DossierHeader from "@/components/DossierHeader";
+import AdminOnly from "@/components/AdminOnly";
+import NocAthleteCard from "@/components/NocAthleteCard";
 import ReportSection from "@/components/ReportSection";
 import ReportNav from "@/components/ReportNav";
 import WeeklyDashboard from "@/components/WeeklyDashboard";
@@ -51,7 +53,8 @@ export default async function ReportPage({
   if (!report || !noc) notFound();
 
   const group = getProgramGroup(noc.programGroup);
-  const athleteCount = countAthletesForNoc(noc.code);
+  // The sports section is only offered once athletes have been loaded.
+  const athleteView = hasAthleteData() ? getNocAthleteView(noc.code) : undefined;
   const { previous, next } = getAdjacentReports(report.id);
   const trend = getInitiativeTrend(report.nocCode, report.id);
   const initiativeHistories = Object.fromEntries(
@@ -64,25 +67,34 @@ export default async function ReportPage({
   return (
     <main className="mx-auto w-full max-w-canvas flex-1 px-6 pb-24 pt-10 print:pb-4 print:pt-0 sm:px-10 sm:pt-14">
       <div className="flex items-center justify-between gap-4 print:hidden">
-        <Link
-          href={`/${group.slug}`}
-          className="eyebrow inline-flex items-center gap-1.5 text-navy-faint transition-colors hover:text-blue-dim"
-        >
-          <span aria-hidden>&larr;</span> {group.label} Committees
-        </Link>
-        {athleteCount > 0 && (
+        <AdminOnly>
           <Link
-            href={`/athletes/${noc.code}`}
-            className="eyebrow inline-flex items-center gap-1.5 text-blue transition-colors hover:text-blue-dim"
+            href={`/${group.slug}`}
+            className="eyebrow inline-flex items-center gap-1.5 text-navy-faint transition-colors hover:text-blue-dim"
           >
-            Athletes ({athleteCount}) <span aria-hidden>&rarr;</span>
+            <span aria-hidden>&larr;</span> {group.label} Committees
           </Link>
-        )}
+        </AdminOnly>
       </div>
 
       <div className="mt-8">
         <DossierHeader noc={noc} report={report} />
       </div>
+
+      {hasAthleteData() && (
+        <div className="mt-6 print:hidden">
+          <NocAthleteCard
+            nocCode={noc.code}
+            summary={
+              athleteView && {
+                athletes: athleteView.counts.total,
+                sports: athleteView.sports.length,
+                results: athleteView.results,
+              }
+            }
+          />
+        </div>
+      )}
 
       <div className="mt-12">
         <WeeklyDashboard
