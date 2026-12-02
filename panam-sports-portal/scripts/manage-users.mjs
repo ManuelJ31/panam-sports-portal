@@ -4,7 +4,7 @@
 //   npm run users                                  create anything missing, rewrite the outputs
 //   npm run users -- --add-admin <username> "<Label>" [--owner]
 //   npm run users -- --reset <username>            give that user a new password
-//   npm run users -- --reset-committees            new easy-to-remember passwords for every committee
+//   npm run users -- --reset-committees            new simple passwords (Name + 4 digits) for every committee
 //   npm run users -- --set <username> "<password>" choose a password yourself (min. 8 characters)
 //   npm run users -- --remove <username>
 //
@@ -15,9 +15,10 @@
 //                    copy it to .env.local to try the login locally
 //
 // Existing passwords never change unless you --reset or --set them.
-// Committee passwords are three words and a number ("river-coral-tiger-47"):
-// easy to remember and to read out (about 29 bits). Admin/owner passwords stay
-// fully random, because they open every committee.
+// Committee passwords are the committee name and four random digits
+// ("Grenada4827"): easy to remember and to read out, but weak (about 13 bits),
+// so pair them with a login rate limit in the Vercel Firewall. Admin/owner
+// passwords stay fully random, because they open every committee.
 
 import { randomBytes, randomInt, scryptSync } from "node:crypto";
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
@@ -41,24 +42,16 @@ function newPassword() {
   return `${group()}-${group()}-${group()}`;
 }
 
-const WORDS = [...new Set(`acorn amber anchor apple arrow aspen autumn badge bamboo beach berry birch bison
-blossom breeze bridge brook cabin cactus camel candle canoe canyon carbon cedar cherry cliff cloud clover
-cobalt comet coral cotton crane creek crystal daisy dawn delta desert dolphin dragon dune eagle ember falcon
-feather fern field flame forest fox garden ginger glacier gold granite grove harbor hawk hazel heron hill
-honey island ivory jaguar jasmine jungle kayak kite lagoon lake lantern laurel lemon lilac lily lotus maple
-marble meadow mango mirror moon moss mountain nectar north oasis ocean olive orange orchid otter palm panda
-pearl pebble pepper pine planet plum pond poppy prairie quartz rabbit rain raven reef ribbon river robin
-rocket rose sage sailor sand shadow shell silver sky sparrow spring star stone storm summer sunset swan tango
-thunder tiger timber topaz tulip tundra turtle valley velvet violet walnut wave willow winter wolf zebra
-apricot basil beacon blaze boulder bronze canal castle cheetah cinnamon citrus copper cypress dahlia ebony
-fjord galaxy garnet harvest iris jade juniper koala lava lynx magnet nutmeg opal peach pilot quill radar
-saffron`.split(/\s+/))];
-
-function memorablePassword() {
-  const word = () => WORDS[randomInt(WORDS.length)];
-  return `${word()}-${word()}-${word()}-${randomInt(10, 100)}`;
+// Short names used in committee passwords ("Grenada4827").
+const SHORT_NAMES = {
+  ANT: "Antigua", BIZ: "Belize", CAY: "Cayman", DMA: "Dominica", GRN: "Grenada",
+  HON: "Honduras", LCA: "StLucia", SKN: "StKitts", SUR: "Suriname", TTO: "Trinidad",
+};
+function committeePassword(user) {
+  const name = SHORT_NAMES[user.noc] ?? user.label.replace(/[^A-Za-z]/g, "");
+  return `${name}${randomInt(1000, 10000)}`;
 }
-const passwordFor = (user) => (user.role === "noc" ? memorablePassword() : newPassword());
+const passwordFor = (user) => (user.role === "noc" ? committeePassword(user) : newPassword());
 
 function hashPassword(password) {
   const salt = randomBytes(16);
