@@ -6,6 +6,7 @@
 //   npm run users -- --reset <username>            give that user a new password
 //   npm run users -- --reset-committees            new simple passwords (Name + 4 digits) for every committee
 //   npm run users -- --set <username> "<password>" choose a password yourself (min. 8 characters)
+//   npm run users -- --set-committee <NOC> <username> "<password>"   fixed login for a committee (min. 6 characters)
 //   npm run users -- --remove <username>
 //
 // Everything lives in .secrets/ (ignored by git):
@@ -70,7 +71,14 @@ const args = process.argv.slice(2);
 const changes = [];
 
 function ensure(user) {
-  if (store.users.some((u) => u.username === user.username)) return;
+  // A committee that already has a login (even renamed) is not created again.
+  if (
+    store.users.some(
+      (u) => u.username === user.username || (user.role === "noc" && u.role === "noc" && u.noc === user.noc)
+    )
+  ) {
+    return;
+  }
   store.users.push({ ...user, password: passwordFor(user) });
   changes.push(`created ${user.username}`);
 }
@@ -93,7 +101,8 @@ for (let i = 0; i < args.length; i++) {
     const owner = args[i + 1] === "--owner" && ++i;
     ensure({ username, label, role: owner ? "owner" : "admin" });
   } else if (flag === "--reset") {
-    const user = store.users.find((u) => u.username === (args[++i] ?? "").toLowerCase());
+    const target = (args[++i] ?? "").toLowerCase();
+    const user = store.users.find((u) => u.username === target);
     if (!user) throw new Error("Unknown username for --reset");
     user.password = passwordFor(user);
     changes.push(`new password for ${user.username}`);
@@ -102,8 +111,26 @@ for (let i = 0; i < args.length; i++) {
       user.password = passwordFor(user);
     }
     changes.push("new passwords for every committee");
+  } else if (flag === "--set-committee") {
+    // --set-committee <NOC> <username> <password>: fixed login chosen by Panam Sports.
+    const nocCode = (args[++i] ?? "").toUpperCase();
+    const user = store.users.find((u) => u.role === "noc" && u.noc === nocCode);
+    const username = (args[++i] ?? "").toLowerCase();
+    const password = args[++i] ?? "";
+    if (!user) throw new Error("Unknown committee code for --set-committee");
+    if (!/^[a-z0-9._-]{3,32}$/.test(username)) throw new Error("Invalid username for --set-committee");
+    if (store.users.some((u) => u !== user && u.username === username)) {
+      throw new Error(`Username ${username} is already taken`);
+    }
+    if (password.length < 6 || password !== password.trim()) {
+      throw new Error("The password needs at least 6 characters and no spaces at the ends");
+    }
+    user.username = username;
+    user.password = password;
+    changes.push(`login set for ${user.noc}: ${username}`);
   } else if (flag === "--set") {
-    const user = store.users.find((u) => u.username === (args[++i] ?? "").toLowerCase());
+    const target = (args[++i] ?? "").toLowerCase();
+    const user = store.users.find((u) => u.username === target);
     const password = args[++i] ?? "";
     if (!user) throw new Error("Unknown username for --set");
     if (password.length < 8 || password !== password.trim()) {

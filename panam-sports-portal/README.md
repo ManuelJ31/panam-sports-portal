@@ -199,6 +199,7 @@ npm run users -- --add-admin ioc "IOC"          # extra administrator (add --own
 npm run users -- --reset grn                    # new password for one user
 npm run users -- --reset-committees             # new simple passwords (Name + 4 digits) for every committee
 npm run users -- --set grn "grenada2027"        # choose a password yourself (min. 8 characters)
+npm run users -- --set-committee GRN grenada "Lima2019"   # fixed username and password for a committee
 npm run users -- --remove ioc
 ```
 
