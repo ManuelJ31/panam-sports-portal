@@ -644,6 +644,129 @@
       ]
     },
     {
+      "id": "PS-ANT-2026-W33",
+      "nocCode": "ANT",
+      "year": 2026,
+      "week": "W33",
+      "weekNumber": 33,
+      "weekStartDate": "2026-12-07",
+      "weekEndDate": "2026-12-13",
+      "methodologist": "Tatiana Obregon",
+      "methodologistPrimarySpecialization": null,
+      "methodologistSecondarySpecialization": null,
+      "submissionDate": "2026-12-13",
+      "status": "Approved",
+      "dashboardPdf": "/dashboards/PS-ANT-2026-W33.pdf",
+      "phaseName": "Phase 02",
+      "phaseStartDate": "2026-08-10",
+      "phaseEndDate": "2027-01-03",
+      "executiveSummary": "This week, efforts focused on contacting national federation presidents, coaches, and priority athletes to encourage them to complete the database surveys. General planning for the upcoming in-person technical visit was also carried out. Additionally, technical recommendations were provided to the Athletes’ Commission to support its youth sports development initiative in Antigua and Barbuda. Updated information on the qualification pathway for the Lima 2027 Pan American Games was also shared with swimming coaches.",
+      "supportNeeded": "Verify whether the Phase 1 submission process was completed correctly through the Olympic Solidarity RELAY platform.",
+      "nextWeekFocus": "On-site technical visit focused on planning the 2027 competition calendar, prioritizing strategic athletes, conducting technical monitoring visits, and holding meetings with the Secretary General of the Antigua and Barbuda NOC",
+      "objectives": [
+        {
+          "priority": 1,
+          "objective": "Conduct in-person activities focused on December 2026 sports planning and technical visits Antigua",
+          "expectedResult": "General Schedule of Technical Visits and In-Person Activities",
+          "successIndicator": "Guidance and confirmation from the Secretary General of the Antigua and Barbuda NOC "
+        },
+        {
+          "priority": 2,
+          "objective": "Continue consolidating the three institutional databases of the Antigua and Barbuda NOC.",
+          "expectedResult": "Receive responses from the national sports federations to begin collecting information for the Antigua and Barbuda NOC databases.",
+          "successIndicator": "Increase the number of responses across the three key database areas: athletes, coaches, and national sports federations"
+        },
+        {
+          "priority": 3,
+          "objective": "Continue developing the document outlining the main qualification events for the Lima 2027 Pan American Games",
+          "expectedResult": "Significant progress in  Athletics and Swimming",
+          "successIndicator": "2027 Competition Calendar programs"
+        }
+      ],
+      "initiatives": [
+        {
+          "id": "INI034",
+          "name": "Athlete Database – Lima 2027 and Los Angeles 2028 Prospects",
+          "category": "Strategic",
+          "weeklyProgress": 7,
+          "previousWeeklyProgress": 4,
+          "status": "In Progress",
+          "briefUpdate": "The number of responses to the athlete surveys increased."
+        },
+        {
+          "id": "INI035",
+          "name": "National Federations and Coaches Database – Antigua and Barbuda NOC",
+          "category": "Administrative",
+          "weeklyProgress": 5,
+          "previousWeeklyProgress": 2,
+          "status": "In Progress",
+          "briefUpdate": "Progress in data collection has been slow, particularly among coaches."
+        },
+        {
+          "id": "INI036",
+          "name": "Strategic Sports Plan for the Antigua and Barbuda National Olympic Committee",
+          "category": "Strategic",
+          "weeklyProgress": 4,
+          "previousWeeklyProgress": 4,
+          "status": "In Progress",
+          "briefUpdate": "Technical contributions were provided to the Athletes’ Commission to strengthen initiatives focused on youth sports development."
+        }
+      ],
+      "challenges": [],
+      "activities": [
+        {
+          "date": "2026-12-08",
+          "description": "Contact athletes, national sports federations, and coaches to support data collection through the surveys and gather the information needed to develop the 2027 Sports Work Plan",
+          "category": "Monitoring",
+          "stakeholder": "Federation",
+          "resultProgress": "Strengthen follow-up efforts to collect all the required information through the three surveys: athletes, coaches, and national sports federations",
+          "status": "In Progress"
+        },
+        {
+          "date": "2026-12-09",
+          "description": "Begin developing the technical document outlining the key qualification events taking place in 2027 for the Lima 2027 Pan American Games, with a focus on priority athletes",
+          "category": "Technical Assistance",
+          "stakeholder": "External Partners",
+          "resultProgress": "Begin developing the qualification pathway document to identify the key qualifying events for the Lima 2027 Pan American Games, as well as major competitions for each sport.",
+          "status": "In Progress"
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Plan the general activities and key agenda items for the in-person visit.",
+          "category": "Technical Assistance",
+          "stakeholder": "NOC Leadership",
+          "resultProgress": "Continue developing the proposal for the December in-person technical visit",
+          "status": "In Progress"
+        }
+      ],
+      "stakeholderEngagements": [
+        {
+          "type": "NOC Leadership",
+          "level": "Institutional",
+          "name": "Cliff Williams ",
+          "role": "Secretary General  NOC Antigua and Barbuda National Olympic Committee"
+        },
+        {
+          "type": "National Federation",
+          "level": "Institutional",
+          "name": "Len Mussington ",
+          "role": "President Boxing ANT"
+        },
+        {
+          "type": "National Federation",
+          "level": "Institutional",
+          "name": "Rameez Mascall ",
+          "role": "President Feicing"
+        },
+        {
+          "type": "NOC Staff",
+          "level": "Institutional",
+          "name": "Erik Henry",
+          "role": "Administrative Support Staff of the Antigua and Barbuda National Olympic Committee (NOC)."
+        }
+      ]
+    },
+    {
       "id": "PS-BIZ-2026-W07",
       "nocCode": "BIZ",
       "year": 2026,
@@ -4266,6 +4389,175 @@
       ]
     },
     {
+      "id": "PS-BIZ-2026-W32",
+      "nocCode": "BIZ",
+      "year": 2026,
+      "week": "W32",
+      "weekNumber": 32,
+      "weekStartDate": "2026-11-30",
+      "weekEndDate": "2026-12-06",
+      "methodologist": "Andres Duque",
+      "methodologistPrimarySpecialization": "Metodologia del entrenamiento y Gestion del Alto Rendimiento",
+      "methodologistSecondarySpecialization": "Despores de Tiempo y Marca",
+      "submissionDate": "2026-12-08",
+      "status": "Approved",
+      "dashboardPdf": "/dashboards/PS-BIZ-2026-W32.pdf",
+      "phaseName": "Phase 02",
+      "phaseStartDate": "2026-08-10",
+      "phaseEndDate": "2027-01-03",
+      "executiveSummary": "This week marked a transition from federation characterization and methodological development toward institutional implementation. The Sports Prioritization Model V3 and its technical report were consolidated, integrating findings from 21 of 23 national federations (91.3%). The results, priority groups and planning instruments were presented to BOCGA leadership on December 2. On December 4, nine methodological documents were formally submitted, and the IOC RELAY platform was updated with the reports and supporting documentation. The Coach Assistance Program Application Form was revised to strengthen the quality and consistency of federation submissions. Competition monitoring included Belize's participation at the World Aquatics Swimming Championships and the U21 Men's Central American Volleyball Championship. Coaching reports, training records and the Belize City Triathlon post-event review complemented the technical information available. The next stage requires institutional decisions, structured federation action plans and continuity of methodological support.",
+      "supportNeeded": "Following the proposal discussed with BOC leadership, support from Panam Sports is requested to assess the feasibility of extending the methodological assignment in Belize from January to March 2027, facilitating the implementation of the next phase of the project.",
+      "nextWeekFocus": "Consolidate the final outcomes of the assignment, follow up on institutional feedback, define outstanding technical actions and establish recommendations for the continuity of federation planning, sports prioritization and performance monitoring in 2027.",
+      "objectives": [
+        {
+          "priority": 1,
+          "objective": "Consolidate the application of the Belize Sports Prioritization Model, integrating federation characterization findings, updated evaluation criteria, competitive results and territorial information to establish a technical reference for institutional decision-making.",
+          "expectedResult": "Provide BOCGA with an integrated technical assessment identifying priority sports, athletes with greater competitive potential and the specific development needs of national federations.",
+          "successIndicator": "Updated prioritization model and technical report consolidated and formally submitted to BOCGA leadership."
+        },
+        {
+          "priority": 2,
+          "objective": "Consolidate the methodological instruments developed throughout the assignment and strengthen their institutional integration, establishing the basis for federation planning, coaching assistance and technical monitoring.",
+          "expectedResult": "Provide BOCGA leadership with a comprehensive set of methodological tools to guide the next phase of federation development and support the continuity of the technical process.",
+          "successIndicator": "Nine methodological documents formally submitted and the Coach Assistance Program Application Form updated."
+        },
+        {
+          "priority": 3,
+          "objective": "Strengthen the collection of technical information through monitoring of national and international competitions, coaching reports and athlete preparation records.",
+          "expectedResult": "Complement federation characterization with updated performance results, training information and competition evidence to support future technical decisions.",
+          "successIndicator": "International competition results monitored, federation coaching reports received and technical coordination maintained for national sporting events."
+        }
+      ],
+      "initiatives": [
+        {
+          "id": "INI016",
+          "name": "Federation Performance Planning and Technical Coordination",
+          "category": "Strategic",
+          "weeklyProgress": 9,
+          "previousWeeklyProgress": 9,
+          "status": "In Progress",
+          "briefUpdate": "Presented the federation planning framework to BOCGA leadership and discussed the transition toward individual federation action plans, including the proposed January 2027 planning workshop."
+        },
+        {
+          "id": "INI017",
+          "name": "Strategic Competition Planning and Preparation Support",
+          "category": "High Performance",
+          "weeklyProgress": 9,
+          "previousWeeklyProgress": 9,
+          "status": "In Progress",
+          "briefUpdate": "Consolidated the international competition reference documents, including the Dakar 2026 proposal, standardized reporting format and Belize Games Results 2025–2026. Continued monitoring international sporting participation."
+        },
+        {
+          "id": "INI025",
+          "name": "Belize Sports Prioritization Model",
+          "category": "Strategic",
+          "weeklyProgress": 10,
+          "previousWeeklyProgress": 9,
+          "status": "Completed",
+          "briefUpdate": "Completed the technical consolidation and institutional submission of the Sports Prioritization Model V3, characterization questionnaire and technical report, establishing priority groups and identifying federation development needs."
+        },
+        {
+          "id": "INI026",
+          "name": "Sports Training Planning, Organization and Monitoring",
+          "category": "Development",
+          "weeklyProgress": 9,
+          "previousWeeklyProgress": 8,
+          "status": "In Progress",
+          "briefUpdate": "Strengthened the technical monitoring framework through the updated Coach Assistance Program Application Form, submission of annual planning tools and collection of federation coaching and training reports."
+        }
+      ],
+      "challenges": [
+        {
+          "category": "Coordination",
+          "description": "Following the formal submission of the methodological documents, institutional decisions are required to establish their implementation sequence, responsibilities and integration into BOC's technical operations.",
+          "status": "In Progress",
+          "actionNeeded": "Coordinate institutional feedback, confirm the adoption of the methodological instruments and establish responsibilities and timelines for their implementation.",
+          "priority": "High"
+        },
+        {
+          "category": "Technical",
+          "description": "The results of the Sports Prioritization Model must be translated into specific federation action plans addressing identified performance gaps, athlete development opportunities and preparation requirements.",
+          "status": "In Progress",
+          "actionNeeded": "Define the methodology, content and operational requirements for the proposed federation planning workshop in January 2027, using the prioritization results as its technical foundation.",
+          "priority": "High"
+        },
+        {
+          "category": "Technical",
+          "description": "Differences in the structure and content of coaching reports, training records and competition evaluations limit the systematic assessment of athlete preparation and federation performance.",
+          "status": "In Progress",
+          "actionNeeded": "Establish common reporting requirements and connect coaching assistance, training monitoring and competition evaluation with federation objectives and annual sports plans.",
+          "priority": "High"
+        },
+        {
+          "category": "Coordination",
+          "description": "The transition toward implementation of the methodological instruments requires continuity in technical coordination, particularly during the initial stages of federation planning for 2027.",
+          "status": "In Progress",
+          "actionNeeded": "Define the technical follow-up arrangements, responsibilities and institutional support required to maintain the continuity of the process beyond the current assignment period.",
+          "priority": "High"
+        }
+      ],
+      "activities": [
+        {
+          "date": "2026-11-30",
+          "description": "Consolidated the Sports Prioritization Model and its technical report, integrating updated federation scores, evaluation criteria, territorial coverage, competitive evidence and identified development needs.",
+          "category": "Strategic Planning",
+          "stakeholder": "Technical Staff",
+          "resultProgress": "Established an updated technical assessment based on consultations with 21 of 23 national federations (91.3%), incorporating a dynamic evaluation matrix, priority groups and development gaps to guide federation action plans and institutional resource allocation.",
+          "status": "Completed"
+        },
+        {
+          "date": "2026-12-02",
+          "description": "Presented and discussed the Sports Prioritization Model results, federation priority groups, 2026–2030 planning framework, annual sports calendar and preparation considerations for Malta 2027 with BOCGA leadership.",
+          "category": "Strategic Planning",
+          "stakeholder": "NOC Leadership",
+          "resultProgress": "Established the technical basis for transitioning from federation characterization and prioritization toward specific action plans. Discussed the proposed federation planning workshop for January 9–10, 2027, and the continuity of methodological support.",
+          "status": "Completed"
+        },
+        {
+          "date": "2026-12-04",
+          "description": "Consolidated and formally submitted nine methodological documents to BOCGA leadership in coordination with the local sports methodologist. Reviewed and updated the Coach Assistance Program Application Form and updated the IOC RELAY platform with the methodological reports and supporting documents.",
+          "category": "Coordination",
+          "stakeholder": "NOC Leadership",
+          "resultProgress": "Delivered the prioritization model V3, characterization questionnaire, technical report, Dakar 2026 proposal and reporting format, Belize Games Results 2025–2026, Coach Assistance Application V2, Federation Planning Framework 2026–2030 and annual sports calendar guide. Updated RELAY to document the methodological work completed.",
+          "status": "Completed"
+        },
+        {
+          "date": "2026-12-06",
+          "description": "Monitored sporting activities throughout the week, including Davia Richardson's participation at the World Aquatics Swimming Championships (25m), Belize's U21 men's volleyball team and coordination for the international karate tournament. Received coaching and training reports from Cycling, Swimming and Table Tennis, and the Belize City Triathlon post-event review.",
+          "category": "Monitoring",
+          "stakeholder": "Federation",
+          "resultProgress": "Recorded Richardson's 51st place among 78 swimmers in the 50m butterfly (28.23) and a reported personal best in the 100m freestyle. Continued monitoring U21 volleyball through the Belize–El Salvador match and collected coaching, training and post-event documentation to strengthen technical follow-up.",
+          "status": "Completed"
+        }
+      ],
+      "stakeholderEngagements": [
+        {
+          "type": "NOC Leadership",
+          "level": "Institutional",
+          "name": "Allan Sharp",
+          "role": "President, BOC"
+        },
+        {
+          "type": "NOC Leadership",
+          "level": "Institutional",
+          "name": "Giovanni Alamilla",
+          "role": "Secretary General, BOC"
+        },
+        {
+          "type": "NOC Leadership",
+          "level": "Institutional",
+          "name": "Eduardo Villanueva",
+          "role": "General Manager, BOC"
+        },
+        {
+          "type": "NOC Leadership",
+          "level": "Institutional",
+          "name": "Emerson Baptist",
+          "role": "BOC Sports Methodologist"
+        }
+      ]
+    },
+    {
       "id": "PS-CAY-2026-W28",
       "nocCode": "CAY",
       "year": 2026,
@@ -4894,6 +5186,111 @@
           "level": "Institutional",
           "name": "Shakeina Bush",
           "role": "CIOC General Secretary"
+        }
+      ]
+    },
+    {
+      "id": "PS-CAY-2026-W33",
+      "nocCode": "CAY",
+      "year": 2026,
+      "week": "W33",
+      "weekNumber": 33,
+      "weekStartDate": "2026-12-07",
+      "weekEndDate": "2026-12-13",
+      "methodologist": "Luca Carvalho",
+      "methodologistPrimarySpecialization": null,
+      "methodologistSecondarySpecialization": null,
+      "submissionDate": "2026-12-13",
+      "status": "Approved",
+      "dashboardPdf": "/dashboards/PS-CAY-2026-W33.pdf",
+      "phaseName": "Phase 02",
+      "phaseStartDate": "2026-08-10",
+      "phaseEndDate": "2027-01-03",
+      "executiveSummary": "This week, work focused on consolidating Athlete Development Pathway pilot evidence and developing initial pathway proposals for Swimming, Sailing and Volleyball. The analysis identified differences in implementation feasibility and reinforced the need to distinguish existing programmes from planned opportunities.\n\nThe proposed pathways apply the principles of Sport Formation, Sporting Excellence and Sport for Life while preserving sport-specific requirements.\n\nEducational resources for the proposed Coach Developer Foundation Workshop are available, including an 85-slide presentation supporting 10 hours of interactive online learning.\n\nThe Sport Development Framework submitted during the previous week remains pending CIOC feedback. The next phase will focus on federation validation, institutional consultation and preparation for sustainable local implementation.",
+      "supportNeeded": "No specific additional support has been identified. ",
+      "nextWeekFocus": "Validate proposed Athlete Pathways with federations, follow up on CIOC's review of the Sport Development Framework and establish the institutional and operational requirements for delivering the Coach Developer Foundation Workshop",
+      "objectives": [
+        {
+          "priority": 1,
+          "objective": "Translate the findings from the federation pilots into a structured approach to Athlete Pathway development",
+          "expectedResult": "A proposed pathway structure applicable across different sports",
+          "successIndicator": "Federation-specific pathway proposals reflecting existing programmes, development opportunities and identified gaps"
+        },
+        {
+          "priority": 2,
+          "objective": "Prepare educational and facilitation resources for the proposed Coach Developer Foundation Workshop",
+          "expectedResult": "A structured learning experience suitable for remote delivery",
+          "successIndicator": "Four complete workshop modules supported by presentation materials"
+        },
+        {
+          "priority": 3,
+          "objective": "Prepare for institutional feedback and future implementation of the submitted framework",
+          "expectedResult": "Identification of any adjustments required by CIOC",
+          "successIndicator": "Institutional feedback received and documented"
+        }
+      ],
+      "initiatives": [
+        {
+          "id": "INI031",
+          "name": "CIOC Coach Development Program",
+          "category": "Educational",
+          "weeklyProgress": 9,
+          "previousWeeklyProgress": 9,
+          "status": "In Progress",
+          "briefUpdate": "The proposed Coach Developer Foundation Workshop is supported by a complete 85-slide presentation covering four 150-minute online sessions. These resources provide a foundation for developing local Coach Developer capacity through practical learning, simulated professional activities and formative assessment. CIOC approval, participant identification and delivery arrangements remain unconfirmed."
+        },
+        {
+          "id": "INI032",
+          "name": "CIOC Athlete Development Pathways",
+          "category": "Development",
+          "weeklyProgress": 9,
+          "previousWeeklyProgress": 8,
+          "status": "In Progress",
+          "briefUpdate": "Consolidated the findings from the federation pilots and progressed towards structured Athlete Pathway proposals for Swimming, Sailing and Volleyball. The proposed pathways connect Sport Formation, Sporting Excellence and Sport for Life through existing and potential development opportunities. The next phase requires federation validation of programme availability, progression criteria, transitions and operational feasibility."
+        },
+        {
+          "id": "INI033",
+          "name": "CIOC Development Framework",
+          "category": "Strategic",
+          "weeklyProgress": 9,
+          "previousWeeklyProgress": 10,
+          "status": "Completed",
+          "briefUpdate": "The Cayman Islands Sport Development Framework, submitted to CIOC during the previous reporting week, remains the common methodological reference for connecting the three development areas, Athlete Pathways and Coach Development. This week's pathway design work applied its underlying principles. No new institutional feedback, approval or formal implementation decisions have been confirmed"
+        }
+      ],
+      "challenges": [],
+      "activities": [
+        {
+          "date": "2026-12-07",
+          "description": "Reviewed and consolidated the available evidence from the Athlete Development Pathway pilots, distinguishing implemented activities from proposed solutions and unresolved barriers",
+          "category": "Technical Assistance",
+          "stakeholder": "NOC Leadership",
+          "resultProgress": "Identified differences in implementation feasibility across the three pilot sports",
+          "status": "In Progress"
+        },
+        {
+          "date": "2026-12-08",
+          "description": "Developed initial Athlete Pathway proposals connecting federation programmes across Sport Formation, Sporting Excellence and Sport for Life",
+          "category": "Technical Assistance",
+          "stakeholder": "NOC Leadership",
+          "resultProgress": "Established a common approach to describing development opportunities while preserving sport-specific structures. Initial proposals were prepared for Swimming, Sailing and integrated Volleyball pathways. Federation consultation and validation remain necessary",
+          "status": "In Progress"
+        },
+        {
+          "date": "2026-12-09",
+          "description": "Prepared comprehensive educational resources for the proposed 10-hour Coach Developer Foundation Workshop, including an editable 85-slide presentation ",
+          "category": "Technical Assistance",
+          "stakeholder": "NOC Leadership",
+          "resultProgress": "The materials support four interactive online sessions covering professional conduct, coach learning, observation, developmental conversations, reflection and peer learning. Facilitation timings, practical exercises and formative assessment requirements have been established",
+          "status": "In Progress"
+        }
+      ],
+      "stakeholderEngagements": [
+        {
+          "type": "NOC Leadership",
+          "level": "Institutional",
+          "name": "Shakeina Bush",
+          "role": "General Secretary"
         }
       ]
     },
@@ -12365,6 +12762,146 @@
       ]
     },
     {
+      "id": "PS-HON-2026-W33",
+      "nocCode": "HON",
+      "year": 2026,
+      "week": "W33",
+      "weekNumber": 33,
+      "weekStartDate": "2026-12-07",
+      "weekEndDate": "2026-12-13",
+      "methodologist": "David Sampaio",
+      "methodologistPrimarySpecialization": null,
+      "methodologistSecondarySpecialization": null,
+      "submissionDate": "2026-12-13",
+      "status": "Approved",
+      "dashboardPdf": "/dashboards/PS-HON-2026-W33.pdf",
+      "phaseName": "Phase 02",
+      "phaseStartDate": "2026-08-10",
+      "phaseEndDate": "2027-01-03",
+      "executiveSummary": "Una semana muy productiva y con muchos avances en diversas áreas. La carta de incorporación de Honduras al CISM ya está lista para la firma del Jefe del Estado Mayor de las Fuerzas Armadas (CEMFA). El PAAR ha registrado avances en su borrador y ya ha sido aprobado por todos los departamentos del CEMFA; queda pendiente la revisión por parte del propio CEMFA y su posterior envío al Secretario de Defensa. El ACT con el COB ya ha sido enviado al COH para su evaluación y posterior firma. Las acciones paralelas en el marco de las alianzas con las Federaciones de Gimnasia y de Tenis de Mesa también han registrado avances. ",
+      "supportNeeded": "No",
+      "nextWeekFocus": "Para la próxima semana, se espera avanzar en los asuntos previstos en el cronograma de trabajo establecido para el mes de diciembre.",
+      "objectives": [
+        {
+          "priority": 1,
+          "objective": "Gobernanza - Consolidar el organigrama actual",
+          "expectedResult": "Tener una reunión para presentar la propuesta de organigrama al Presidente del COH, y que dicha propuesta de organigrama sea presentada en la próxima reunión del Comité Ejecutivo.",
+          "successIndicator": "El organigrama fue presentado al presidente del COH; el presidente realizó algunos ajustes y lo aprobó. Esta propuesta de organigrama será presentada en la próxima reunión del Comité Ejecutivo."
+        },
+        {
+          "priority": 2,
+          "objective": "Convenio con las Fuerzas Armadas - Programa de Atletas de Alto Rendimiento",
+          "expectedResult": "Ajustar el borrador en la reunión de coordinación del Programa de Atletas de Alto Rendimiento, proponer fechas y acciones para las próximas etapas, y avanzar con el documento en el marco jurídico, presupuestario y estratégico de las Fuerzas Armadas de Honduras.",
+          "successIndicator": "Se llevó a cabo una reunión —contando ya con el borrador ajustado— en el marco de los sistemas jurídico, presupuestario y estratégico de las Fuerzas Armadas de Honduras, tras haber realizado ajustes al borrador del Programa de Atletas de Alto Rendimiento durante la reunión de coordinación y haber definido las próximas fechas y acciones a seguir."
+        },
+        {
+          "priority": 3,
+          "objective": "Cooperación Internacional - Inserción de las Fuerzas Armadas de Honduras en el CISM",
+          "expectedResult": "Expectativa de revisión, por parte de la Auditoría Jurídica Militar, de la carta de incorporación de Honduras al CISM, y la aprobación de dicha carta.",
+          "successIndicator": "Carta de incorporación de Honduras al CISM, revisada y aprobada por la Auditoría Jurídica Militar, y remitida para análisis y firma del Jefe del Estado Mayor de las Fuerzas Armadas."
+        }
+      ],
+      "initiatives": [
+        {
+          "id": "INI038",
+          "name": "Gobernanza institucional en COH ",
+          "category": "Strategic",
+          "weeklyProgress": 7,
+          "previousWeeklyProgress": 6,
+          "status": "On Hold",
+          "briefUpdate": "Reunión con el presidente y el gerente general del COH para realizar ajustes en los puestos propuestos para el nuevo organigrama, con la aprobación de ambos miembros. La próxima semana se presentará ante el Comité."
+        },
+        {
+          "id": "INI039",
+          "name": "Cooperación internacional - Programa de Atletas de Alto Rendimiento de las Fuerzas Armadas",
+          "category": "High Performance",
+          "weeklyProgress": 7,
+          "previousWeeklyProgress": 6,
+          "status": "On Hold",
+          "briefUpdate": "Reunión de coordinación con integrantes de las Fuerzas Armadas para ajustar puntos de divergencia en el borrador del convenio, y envío del borrador al Jefe del Estado Mayor de las Fuerzas Armadas."
+        },
+        {
+          "id": "INI040",
+          "name": "Cooperación internacional - Incorporación de Honduras al CISM",
+          "category": "Strategic",
+          "weeklyProgress": 8,
+          "previousWeeklyProgress": 7,
+          "status": "On Hold",
+          "briefUpdate": "En la reunión celebrada con la Auditoría Jurídica Militar, el departamento jurídico no encontró impedimento alguno para la firma de la Carta del CISM, y el documento (la Carta) fue enviado para la firma del Jefe del Estado Mayor de las Fuerzas Armadas."
+        },
+        {
+          "id": "INI041",
+          "name": "Cooperación internacional - Convenio con el IOB del COB",
+          "category": "Educational",
+          "weeklyProgress": 5,
+          "previousWeeklyProgress": 4,
+          "status": "On Hold",
+          "briefUpdate": "Tras su elaboración y análisis por parte del departamento jurídico del COB, el documento fue enviado a la Presidencia del COB para su examen por parte del presidente del COB y, esta misma semana, ha sido remitido al COH para su consideración."
+        }
+      ],
+      "challenges": [],
+      "activities": [
+        {
+          "date": "2026-12-07",
+          "description": "Cooperación Internacional – Incorporación de las Fuerzas Armadas de Honduras al CISM.\nAvances en las negociaciones de las Fuerzas Armadas relativas a su incorporación al CISM, con la revisión del documento para su envío al CISM. Reunión hoy con la Auditoría Jurídica Militar para ajustar puntos divergentes.",
+          "category": "Meeting",
+          "stakeholder": "Government",
+          "resultProgress": "Se llevó a cabo una reunión el 7 de diciembre con la Auditoría Jurídica Militar para ajustar puntos divergentes. Se constataron avances en las negociaciones de las Fuerzas Armadas relativas a su incorporación al CISM, con la revisión del documento para su envío al CISM.",
+          "status": "In Progress"
+        },
+        {
+          "date": "2026-12-08",
+          "description": "Convenio con las Fuerzas Armadas – Programa de Atletas de Alto Rendimiento. Celebración de una reunión con integrantes de las Fuerzas Armadas en relación con el Programa de Atletas de Alto Rendimiento, para ajustar los puntos divergentes del borrador del convenio entre las Fuerzas Armadas y el COH.",
+          "category": "Coordination",
+          "stakeholder": "Government",
+          "resultProgress": "La celebración de una reunión con integrantes de las Fuerzas Armadas en relación con el Programa de Atletas de Alto Rendimiento, ajustando los puntos divergentes del borrador del convenio entre las Fuerzas Armadas y el COH, lo que permite avanzar en las gestiones ante el departamento jurídico de las Fuerzas Armadas.",
+          "status": "In Progress"
+        },
+        {
+          "date": "2026-12-09",
+          "description": "El organigrama propuesto fue presentado y discutido con el Presidente y el Gerente General del COH.",
+          "category": "Meeting",
+          "stakeholder": "NOC Leadership",
+          "resultProgress": "Presentación, discusión de las vacantes y ajustes en los cargos de la propuesta del nuevo organigrama del Comité Olímpico de Honduras.",
+          "status": "In Progress"
+        },
+        {
+          "date": "2026-12-10",
+          "description": "Se estableció contacto con Sebastian Pereira, del IBO del COB, con el fin de verificar el estado de elaboración del borrador del Acuerdo de Cooperación Técnica (ACT) con el COH; él informó que dicho documento, tras ser analizado por el departamento jurídico del COB, fue enviado a la Presidencia del COB para su consideración. ",
+          "category": "Coordination",
+          "stakeholder": "External Partners",
+          "resultProgress": "Se espera que el Comité Olímpico de Brasil envíe el borrador del ACT esta semana, para que el COH pueda analizarlo con su departamento jurídico y, posteriormente, dar continuidad a los trámites administrativos. El presidente del COB lo analizó y envió el borrador al COH para su consideración.",
+          "status": "In Progress"
+        }
+      ],
+      "stakeholderEngagements": [
+        {
+          "type": "Ministry",
+          "level": "Executive",
+          "name": "Armando Vinicio Valdés",
+          "role": "Viceministro de Deportes en la Comisión Nacional de Deportes, Educación Física y Recreación."
+        },
+        {
+          "type": "Government",
+          "level": "Executive",
+          "name": "Olban Omar Vásquez",
+          "role": "Capitán de las Fuerzas Armadas de Honduras"
+        },
+        {
+          "type": "NOC Leadership",
+          "level": "Institutional",
+          "name": "Hugo Aguilar e José Ubaldo Zavala Valladares",
+          "role": "Gerente General y Presidente del Comité Olímpico Hondureño"
+        },
+        {
+          "type": "Other",
+          "level": "Other",
+          "name": "Sebastian Pereira",
+          "role": "Director del Instituto Olímpico Brasileño del COB"
+        }
+      ]
+    },
+    {
       "id": "PS-LCA-2026-W06",
       "nocCode": "LCA",
       "year": 2026,
@@ -15264,6 +15801,127 @@
           "category": "Coordination",
           "stakeholder": "NOC Leadership",
           "resultProgress": "No executive movement recorded this week on the Sports Medicine Athlete Recovery Project; direct athlete and coaching support remained the primary operational focus.",
+          "status": "Completed"
+        }
+      ],
+      "stakeholderEngagements": []
+    },
+    {
+      "id": "PS-LCA-2026-W32",
+      "nocCode": "LCA",
+      "year": 2026,
+      "week": "W32",
+      "weekNumber": 32,
+      "weekStartDate": "2026-11-30",
+      "weekEndDate": "2026-12-06",
+      "methodologist": "Richard Britton",
+      "methodologistPrimarySpecialization": "Educacion Fisica",
+      "methodologistSecondarySpecialization": "Atletismo",
+      "submissionDate": "2026-12-08",
+      "status": "Approved",
+      "dashboardPdf": "/dashboards/PS-LCA-2026-W32.pdf",
+      "phaseName": "Phase 02",
+      "phaseStartDate": "2026-08-10",
+      "phaseEndDate": "2027-01-03",
+      "executiveSummary": "This week delivered a significant administrative breakthrough alongside strong technical progress across three priority federations. Administratively, I successfully spoke with the SLOC President regarding the Sports Medicine Athlete Recovery Project. Following his request to clarify the nature of the project, target beneficiaries, budget proposal, and participating professionals, I submitted all components except the provider roster, as talks are currently progressing positively with an interested local clinic; the confirmed list of professionals will be submitted to the President this coming week. Technically, Roberto Antonio logged three field updates: in Boxing, Jhon Didier finished the IBA President's World Cup with a 1–1 record while remaining on track for Olympic qualification; in Table Tennis, live observations with Coach Chris Well confirmed DeAndre Calderon's restored motivation and form alongside strong special endurance from Mani and Leshon ahead of DeAndre's December 16 U.S. tournament and the April 2027 Pan American Qualifier; and in Cycling, Denver Alphonse's psychological plan is progressing on schedule with solid physical readiness.",
+      "supportNeeded": "No immediate new operational requests this week; primary focus is concluding local clinic negotiations to finalize the Sports Medicine submission for SLOC approval and managing Q4 athlete transitions.",
+      "nextWeekFocus": "Finalize clinic talks and submit medical provider names to the SLOC President to launch the Sports Medicine project. Conduct DeAndre Calderon's pre-departure visit before his Dec 16 U.S. event, follow up with Denver Alphonse (Cycling), and complete Jhon Didier's year-end Boxing review.",
+      "objectives": [
+        {
+          "priority": 1,
+          "objective": "Re-establish direct communication with the SLOC President to advance and unblock the Sports Medicine Athlete Recovery Project.",
+          "expectedResult": "Direct alignment with executive leadership on required project clarifications—covering scope, beneficiaries, budget proposal, and participating medical professionals.",
+          "successIndicator": "Direct consultation completed with the SLOC President and core clarification documentation submitted (project nature, target beneficiaries, and budget proposal), leaving only final clinician names pending clinic confirmation."
+        },
+        {
+          "priority": 2,
+          "objective": "Evaluate post-competition performance for Boxing (Jhon Didier) and verify competition readiness for Table Tennis athletes targeting the 2027 Pan American Games.",
+          "expectedResult": "Comprehensive review of World Cup results in Boxing and live training verification of motivational recovery and special endurance in Table Tennis.",
+          "successIndicator": "Post-tournament evaluation logged with Coach Yunior Quintero Perez (1–1 IBA President's World Cup record) and live observation completed with Coach Chris Well and Teddy Mathews ahead of DeAndre Calderon's December 16 U.S. tournament."
+        },
+        {
+          "priority": 3,
+          "objective": "Track implementation of the psychological preparation plan for Cycling's top Pan American prospect.",
+          "expectedResult": "Verification of mental-readiness progression and physical condition for Denver Alphonse.",
+          "successIndicator": "Direct review conducted confirming adherence to his psychological plan and readiness for upcoming load adjustments."
+        }
+      ],
+      "initiatives": [
+        {
+          "id": "INI004",
+          "name": "National Elite Athlete Database & Support Project",
+          "category": "High Performance",
+          "weeklyProgress": 8,
+          "previousWeeklyProgress": 9,
+          "status": "In Progress",
+          "briefUpdate": "Updated athlete profiles across three priority sports: logged Jhon Didier's 1–1 international competition benchmark at the IBA President's World Cup (Boxing), expanded Table Tennis tracking to include Mani and Leshon alongside DeAndre Calderon's special-endurance and motivation markers, and recorded positive psychological plan adherence for Denver Alphonse (Cycling)."
+        },
+        {
+          "id": "INI018",
+          "name": "Methodologist Program Remote Transition",
+          "category": "Strategic",
+          "weeklyProgress": 9,
+          "previousWeeklyProgress": 9,
+          "status": "In Progress",
+          "briefUpdate": "The standardized digital reporting workflow continues to deliver comprehensive multi-sport visibility, capturing three detailed federation logs this week across both domestic training sessions (Table Tennis, Cycling) and overseas international competition (Boxing)."
+        },
+        {
+          "id": "INI023",
+          "name": "Sports Medicine & Rehabilitation Phase 1",
+          "category": "High Performance",
+          "weeklyProgress": 3,
+          "previousWeeklyProgress": 2,
+          "status": "In Progress",
+          "briefUpdate": "Direct dialogue with the SLOC President was successfully re-established this week, moving the project out of its prior administrative pause. Per his request, formal clarifications detailing the nature of the project, target beneficiaries, and budget proposal have been submitted. Final discussions are underway with an interested local clinic, and the confirmed names of participating medical professionals will be submitted to the SLOC President next week."
+        }
+      ],
+      "challenges": [
+        {
+          "category": "Coordination",
+          "description": "With the SLOC President now engaged and the project scope, beneficiary criteria, and budget proposal submitted, final executive clearance depends on confirming the specific medical professionals who will deliver services under the programme.",
+          "status": "Pending Follow-up",
+          "actionNeeded": "Conclude ongoing discussions with the interested local clinic to secure formal clinician commitments and submit the list of participating professionals to the SLOC President this coming week.",
+          "priority": "High"
+        },
+        {
+          "category": "Technical",
+          "description": "Multiple priority athletes are entering critical December transitions—including post-World Cup recovery and holiday load management for Boxing (Jhon Didier) and immediate pre-competition preparation for Table Tennis (DeAndre Calderon competing in the U.S. on December 16)—requiring careful workload modulation to prevent detraining or overreaching ahead of Q1/Q2 2027 qualifiers.",
+          "status": "In Progress",
+          "actionNeeded": "Execute targeted year-end preparation reviews with Boxing and Cycling, and conduct the scheduled pre-departure monitoring visit with DeAndre Calderon prior to December 16.",
+          "priority": "Medium"
+        }
+      ],
+      "activities": [
+        {
+          "date": "2026-11-30",
+          "description": "Post-competition evaluation and preparation review for Boxing following the IBA President's World Cup.",
+          "category": "Strategic Planning",
+          "stakeholder": "Coaches",
+          "resultProgress": "Roberto Antonio evaluated Jhon Didier's participation and ongoing training with Coach Yunior Quintero Perez while competing abroad. Jhon Didier concluded the IBA President's World Cup with a record of 1 win and 1 loss. His preparation remains on schedule in pursuit of Olympic qualification, with an upcoming review scheduled to address year-end training transition considerations.",
+          "status": "Completed"
+        },
+        {
+          "date": "2026-12-02",
+          "description": "Executive consultation with the SLOC President and submission of project clarification package for the Sports Medicine Athlete Recovery Project.",
+          "category": "Coordination",
+          "stakeholder": "NOC Leadership",
+          "resultProgress": "Successfully spoke directly with the SLOC President regarding the Sports Medicine project. In response, he requested clarification on four items: the nature of the project, who it will serve, the budget proposal, and the names of the professionals involved. Submitted all requested details except the professional names, as negotiations are still underway with a local clinic that has expressed strong interest. Finalized clinician names will be submitted to the SLOC President next week.",
+          "status": "In Progress"
+        },
+        {
+          "date": "2026-12-05",
+          "description": "On-site training observation and Pan American qualification alignment for Table Tennis.",
+          "category": "Monitoring",
+          "stakeholder": "Athletes",
+          "resultProgress": "Conducted a live training observation focused primarily on DeAndre Calderon alongside Mani and Leshon. DeAndre is training with high motivation and has returned to his usual competitive form, with strong special endurance observed across the group. Met with Teddy Mathews to confirm ongoing tracking for the April 2027 Pan American Qualifier and scheduled a follow-up visit ahead of DeAndre's December 16 competition in the United States.",
+          "status": "Completed"
+        },
+        {
+          "date": "2026-12-05",
+          "description": "Psychological plan progress check and readiness review for Cycling.",
+          "category": "Technical Assistance",
+          "stakeholder": "Athletes",
+          "resultProgress": "Met directly with Denver Alphonse to assess the progression of his psychological preparation plan. Execution is advancing according to schedule, and the athlete reports feeling in proper physical form. Agreed to maintain close weekly monitoring to evaluate preparation and make plan adjustments if necessary.",
           "status": "Completed"
         }
       ],
@@ -21156,6 +21814,71 @@
           "level": "Institutional",
           "name": "Sonja Johnson",
           "role": "VP TTOC"
+        }
+      ]
+    },
+    {
+      "id": "PS-TTO-2026-W32",
+      "nocCode": "TTO",
+      "year": 2026,
+      "week": "W32",
+      "weekNumber": 32,
+      "weekStartDate": "2026-11-30",
+      "weekEndDate": "2026-12-06",
+      "methodologist": "Scott Novack",
+      "methodologistPrimarySpecialization": "Direccion del Alto Renidmiento",
+      "methodologistSecondarySpecialization": "Deportes de Combate, Rugby",
+      "submissionDate": "2026-12-10",
+      "status": "Approved",
+      "dashboardPdf": "/dashboards/PS-TTO-2026-W32.pdf",
+      "phaseName": "Phase 02",
+      "phaseStartDate": "2026-08-10",
+      "phaseEndDate": "2027-01-03",
+      "executiveSummary": "The TTOC methodology project had two major objectives; 1. Create LA28 High-Performance Plans for targeted NGB's and 2. Create a 20236 Strategic Plan. Through these two objectives, the overall intent was to change the elite athlete funding model by the Ministry of Sport & Youth Affairs (MSYA).\n\nWhile four NGB LA28 High-Performance Plans have been submitted to the MSYA and the 2036 Strategic Planning session is planned for Q1 of 2027, TTOC will present a Tri-Partite Agreement to the MSYA that will help secure funding for NGB's and athletes for LA28 and by doing so, changing the elite athlete funding model.",
+      "supportNeeded": "With contracts expiring on December 31, 22026, to define what the methodologist model looks like in 2027.",
+      "nextWeekFocus": "Submit the final draft of the TTOC/MSYA Executive Summary & Quarterly budget to the Ministry of Sport & Youth Affairs.",
+      "objectives": [
+        {
+          "priority": 1,
+          "objective": "Meet in-person (December 1-6, 2026) with the three NGB's (TTCF, NAAATT, ASATT) & Parasport. The purpose of the in-person meeting was to verify their LA28 High-Performance Plan and Quarterly Budget. Once verified, then create a TTOC/MSYA Executive Summary to official submission to the Ministry of Sport & Youth Affairs.",
+          "expectedResult": "Validate each LA28 High-Performance Plan & Quarterly Budget with each NGB. From the validation, create the TTOC/MSYA Executive Summary for submission to the Ministry.",
+          "successIndicator": "Meeting on December 1 with both NAAATT & TTCF. Then meet with ASATT & TTPC on December 2. The final meeting took place on December 4 with TTOC to discuss the 2036 Strategic Plan."
+        },
+        {
+          "priority": 2,
+          "objective": "The overall objective of the TTOC/LA28 Project is to change the elite athlete/NGB Funding model from payments at the end of the year, to quarterly allocations. Going through this process has set the precedence with the submission of the NGB's LA28 High-Performance Plans with quarterly budgets.",
+          "expectedResult": "The expected result would have the Ministry of Sport & Youth Affairs change it's elite funding model. To tie this all together, would be through a Tri-Partite Agreement between TTOC, MSYA & each NGB, based upon their LA28 plan and budget.",
+          "successIndicator": "MSYA agrees to new quarterly funding model and signs the Tri-Partite Agreement."
+        }
+      ],
+      "initiatives": [
+        {
+          "id": "INI014",
+          "name": "LA28 Plan",
+          "category": "High Performance",
+          "weeklyProgress": 10,
+          "previousWeeklyProgress": 9,
+          "status": "Completed",
+          "briefUpdate": "At Phase 1 of the project, I presented on what high performance was and the purpose of a high-performance plan. This was based upon three principles: Athlete Centered, Coach Driven, Performance Oriented and System Based, the .02of1% principal and hope is not a strategy. In Phase 2 of the project, we applied those principals to targeted NGB's & Parasport. Going through the LA28 planning process, the NGB's were unable to create and planning principals nor framework. So the project pivoted to account for the summer 2026 competitions (Commonwealth Games, CAC Games & World Jr. Athletics Championship). After collecting results and meeting with MSYA, we started Phase 3 of the project. We created a template LA28 High-Performance Plan framework and met with each NGB and Parasport to create a plan. By October 2026, each NGB submitted to TTOC their LA28 High Performance Plan and Budget. These plans were summarized into an Executive Summary and submitted to MSYA. After a meeting with MSYA, the Ministry asked for quarterly budgets. Thus we worked with each NGB and Parasport to modify the plans for resubmission. The final goal was two fold: 1. Get LA28 funding to NGB's/athletes and change the elite athlete funding model from end of year based to quarterly based. "
+        }
+      ],
+      "challenges": [],
+      "activities": [
+        {
+          "date": "2026-12-01",
+          "description": "Travel to Port of Spain and meet one on one with each NGB and Parasport to validate their LA28 High-Performance Plan and quarterly budget.",
+          "category": "Meeting",
+          "stakeholder": "Federation",
+          "resultProgress": "Meetings and validations were concluded with each NGB and Parasport. The TTOC/MSYA Executive Summary & Budget was drafted and reviewed by TTOC and the local methodologist. ",
+          "status": "Completed"
+        }
+      ],
+      "stakeholderEngagements": [
+        {
+          "type": "National Federation",
+          "level": "Institutional",
+          "name": "Rowena Williams, GS TTFC, Shawn Pouchet, GS ASATT, Ephraim Serrett, President NAAATT",
+          "role": "Senior NGB Leadership"
         }
       ]
     }
