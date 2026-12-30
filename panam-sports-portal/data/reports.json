@@ -767,6 +767,254 @@
       ]
     },
     {
+      "id": "PS-ANT-2026-W34",
+      "nocCode": "ANT",
+      "year": 2026,
+      "week": "W34",
+      "weekNumber": 34,
+      "weekStartDate": "2026-12-14",
+      "weekEndDate": "2026-12-20",
+      "methodologist": "Tatiana Obregon",
+      "methodologistPrimarySpecialization": null,
+      "methodologistSecondarySpecialization": null,
+      "submissionDate": "2026-12-19",
+      "status": "Approved",
+      "dashboardPdf": "/dashboards/PS-ANT-2026-W34.pdf",
+      "phaseName": "Phase 02",
+      "phaseStartDate": "2026-08-10",
+      "phaseEndDate": "2027-01-03",
+      "executiveSummary": "An on-site technical visit was conducted in Antigua and Barbuda, including meetings with the Secretary General and the local sports methodologist, as well as technical visits to coaches and strategic athletes in athletics, sailing, and, to a lesser extent, swimming.\n\nA visit to the cricket training facility was also conducted, considering the potential participation of the women's team at the LA 2028 Olympic Games. This initiative highlights the need to begin assessing the sport’s current status, identifying development opportunities, and providing technical and methodological support.",
+      "supportNeeded": "",
+      "nextWeekFocus": "Following the on-site technical visit, individual assessment reports will be prepared for the evaluated athletes. Strategic athlete presentations will be developed to support technical review meetings, performance monitoring, and follow-up within the High Performance Program, focusing on QF Lima 27",
+      "objectives": [
+        {
+          "priority": 1,
+          "objective": "Conduct meetings with the Secretary General and the technical team in Antigua to review and select strategic athletes with qualification potential for the Lima 2027 Pan American Games.",
+          "expectedResult": "Review and validate the list of strategic athletes in Antigua and Barbuda (ANT), with the approval of the Secretary General and the local sports methodologist.",
+          "successIndicator": "Identify and establish the list of strategic athletes."
+        },
+        {
+          "priority": 2,
+          "objective": "Conduct technical visits to athletes’ training sessions.",
+          "expectedResult": "Attend and monitor training sessions of strategic and development athletes.",
+          "successIndicator": null
+        },
+        {
+          "priority": 3,
+          "objective": "Conduct technical visits to athletics, swimming, sailing, and cricket (new sport).",
+          "expectedResult": "Conduct a battery of physical performance tests.",
+          "successIndicator": "Collect relevant information for the preparation of the technical report."
+        }
+      ],
+      "initiatives": [
+        {
+          "id": "INI034",
+          "name": "Athlete Database – Lima 2027 and Los Angeles 2028 Prospects",
+          "category": "Strategic",
+          "weeklyProgress": 7,
+          "previousWeeklyProgress": 7,
+          "status": "In Progress",
+          "briefUpdate": "The identification and prioritization process resulted in a list of 14 strategic athletes."
+        },
+        {
+          "id": "INI035",
+          "name": "National Federations and Coaches Database – Antigua and Barbuda NOC",
+          "category": "Administrative",
+          "weeklyProgress": 3,
+          "previousWeeklyProgress": 5,
+          "status": "In Progress",
+          "briefUpdate": "This area remains a significant challenge, as national federations have not completed the required information. Therefore, a standardized PowerPoint template is proposed for federations to present their development proposals and submit funding requests, ensuring that the minimum technical information is provided to support decision-making and resource allocation."
+        },
+        {
+          "id": "INI036",
+          "name": "Strategic Sports Plan for the Antigua and Barbuda National Olympic Committee",
+          "category": "Strategic",
+          "weeklyProgress": 4,
+          "previousWeeklyProgress": 4,
+          "status": "In Progress",
+          "briefUpdate": "Technical input was provided to the local sports methodologist to support the development of the 2027 Podium Gold implementation calendar."
+        }
+      ],
+      "challenges": [],
+      "activities": [
+        {
+          "date": "2026-12-16",
+          "description": "Technical visits to coaches and strategic athletes in Antigua and Barbuda (ANT).",
+          "category": "Field Visit",
+          "stakeholder": "Athletes",
+          "resultProgress": "Technical visits to athletics (performance assessments of Tyra Fenton) and sailing (Tiger and Malon).",
+          "status": "Completed"
+        },
+        {
+          "date": "2026-12-17",
+          "description": "Working meetings with the assigned local sports methodologist to develop the strategic athletes’ development plan.",
+          "category": "Meeting",
+          "stakeholder": "Technical Staff",
+          "resultProgress": "Working agreements and weekly monitoring meetings were established with the local sports methodologist.",
+          "status": "Completed"
+        },
+        {
+          "date": "2026-12-18",
+          "description": "Begin developing the technical document outlining the key qualification events taking place in 2027 for the Lima 2027 Pan American Games, with a focus on priority athlete",
+          "category": "Technical Assistance",
+          "stakeholder": "NOC Leadership",
+          "resultProgress": "Continue developing the qualification pathway document to identify the key qualifying events for the Lima 2027 Pan American Games, as well as major competitions for each sport.",
+          "status": "In Progress"
+        },
+        {
+          "date": "2026-12-19",
+          "description": "Continue consolidating the three institutional databases for Antigua and Barbuda (ANT): athletes, coaches, and national federations.",
+          "category": "Monitoring",
+          "stakeholder": "",
+          "resultProgress": "Increase the number of responses across the three database categories: athletes, coaches, and national federations.",
+          "status": "In Progress"
+        }
+      ],
+      "stakeholderEngagements": [
+        {
+          "type": "NOC Leadership",
+          "level": "Institutional",
+          "name": "Cliff Williams ",
+          "role": "Secretary General  NOC Antigua and Barbuda National Olympic Committee"
+        },
+        {
+          "type": "NOC Staff",
+          "level": "Institutional",
+          "name": "Chucky Bellotti",
+          "role": "NOC Technical Staff"
+        },
+        {
+          "type": "Athlete",
+          "level": "Field",
+          "name": "Tiger Tayson ",
+          "role": "Sailing Atlhete "
+        },
+        {
+          "type": "Coach",
+          "level": "Field",
+          "name": "Oswald Baptist",
+          "role": "Atlhetics Coach "
+        }
+      ]
+    },
+    {
+      "id": "PS-ANT-2026-W35",
+      "nocCode": "ANT",
+      "year": 2026,
+      "week": "W35",
+      "weekNumber": 35,
+      "weekStartDate": "2026-12-21",
+      "weekEndDate": "2026-12-27",
+      "methodologist": "Tatiana Obregon",
+      "methodologistPrimarySpecialization": null,
+      "methodologistSecondarySpecialization": null,
+      "submissionDate": "2026-12-27",
+      "status": "Approved",
+      "dashboardPdf": "/dashboards/PS-ANT-2026-W35.pdf",
+      "phaseName": "Phase 02",
+      "phaseStartDate": "2026-08-10",
+      "phaseEndDate": "2027-01-03",
+      "executiveSummary": "An on-site technical visit was conducted, including meetings with athletes and coaches, and progress was made in physical performance assessments to provide technical recommendations for training optimization. The NOC’s strategic athlete database was nearly completed, and initial contact was established with the cricket coach and several female athletes following confirmation of the women’s team’s participation in the LA 2028 Olympic Games.",
+      "supportNeeded": "",
+      "nextWeekFocus": "Submission of final reports and institutional documents to the NOC, including the consolidation of progress and achievements over the three-month implementation period.",
+      "objectives": [
+        {
+          "priority": 1,
+          "objective": "Conduct technical visits to athletes’ training sessions.",
+          "expectedResult": "Attend and monitor training sessions of strategic and development athletes.",
+          "successIndicator": "Conduct technical visits to athletics, swimming, sailing, and cricket (new sport)."
+        },
+        {
+          "priority": 2,
+          "objective": "Continue consolidating the three institutional databases of the Antigua and Barbuda NOC.",
+          "expectedResult": "Receive responses from the national sports federations to begin collecting information for the Antigua and Barbuda NOC databases.",
+          "successIndicator": "Increase the number of responses across the three key database areas: athletes, coaches, and national sports federations"
+        }
+      ],
+      "initiatives": [
+        {
+          "id": "INI034",
+          "name": "Athlete Database – Lima 2027 and Los Angeles 2028 Prospects",
+          "category": "Strategic",
+          "weeklyProgress": 8,
+          "previousWeeklyProgress": 7,
+          "status": "In Progress",
+          "briefUpdate": "Of the 14 strategic athletes, only two are still pending."
+        },
+        {
+          "id": "INI035",
+          "name": "National Federations and Coaches Database – Antigua and Barbuda NOC",
+          "category": "Administrative",
+          "weeklyProgress": 4,
+          "previousWeeklyProgress": 3,
+          "status": "In Progress",
+          "briefUpdate": "This area remains a significant challenge, as national federations have not completed the required information. Therefore, a standardized PowerPoint template is proposed for federations to present their development proposals and submit funding requests, ensuring that the minimum technical information is provided to support decision-making and resource allocation."
+        },
+        {
+          "id": "INI036",
+          "name": "Strategic Sports Plan for the Antigua and Barbuda National Olympic Committee",
+          "category": "Strategic",
+          "weeklyProgress": 5,
+          "previousWeeklyProgress": 4,
+          "status": "In Progress",
+          "briefUpdate": "Support was provided to the local methodologist’s professional development during Phase 1, focusing on the selection of physical assessment tests."
+        }
+      ],
+      "challenges": [],
+      "activities": [
+        {
+          "date": "2026-12-21",
+          "description": "Working meetings with the assigned local sports methodologist to develop the strategic athletes’ development plan.",
+          "category": "Technical Assistance",
+          "stakeholder": "Technical Staff",
+          "resultProgress": "Weekly progress review meeting with the designated local methodologist.",
+          "status": "Completed"
+        },
+        {
+          "date": "2026-12-22",
+          "description": "Technical visits to coaches and strategic athletes in Antigua and Barbuda (ANT)",
+          "category": "Field Visit",
+          "stakeholder": "Coaches",
+          "resultProgress": "Technical visits for swimming and observation of cricket.",
+          "status": "Completed"
+        },
+        {
+          "date": "2026-12-27",
+          "description": "Analysis of the test battery results for female track and field athletes.",
+          "category": "Technical Assistance",
+          "stakeholder": "Technical Staff",
+          "resultProgress": "The test results are analyzed and compared against established reference standards to provide technical recommendations to the coaches.",
+          "status": "Completed"
+        }
+      ],
+      "stakeholderEngagements": [
+        {
+          "type": "NOC Leadership",
+          "level": "Institutional",
+          "name": "Cliff Williams ",
+          "role": "Secretary General NOC Antigua and Barbuda National Olympic Committee"
+        },
+        {
+          "type": "NOC Staff",
+          "level": "Institutional",
+          "name": "Chucky Belloti",
+          "role": "NOC Technical Staff"
+        },
+        {
+          "type": "Coach",
+          "level": "Field",
+          "name": "Nelson Molina",
+          "role": "Coach Swimming"
+        },
+        {
+          "type": "Coach",
+          "level": "Field",
+          "name": "Oswald Baptiste",
+          "role": "Coach Athletics "
+        }
+      ]
+    },
+    {
       "id": "PS-BIZ-2026-W07",
       "nocCode": "BIZ",
       "year": 2026,
